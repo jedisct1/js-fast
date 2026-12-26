@@ -1,4 +1,4 @@
-import type { SBoxPool } from "./sbox.ts";
+import { type SBoxPool } from "./sbox.ts";
 import type { FastParams } from "./types.ts";
 /**
  * Derive the S-box pool for `key`.

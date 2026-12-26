@@ -1,6 +1,6 @@
+import { deriveKey } from "#primitives";
 import { deriveSBoxPool, FastCipher } from "../cipher.ts";
 import { encodeParts } from "../encoding.ts";
-import { deriveKey } from "../prf.ts";
 import { type SBoxPool, wipeSBoxPool } from "../sbox.ts";
 import type { FastParams } from "../types.ts";
 import { TOKEN67 } from "./alphabets.ts";

@@ -1,4 +1,10 @@
-import { cdec, cenc } from "./core.ts";
+import {
+	cdec,
+	cenc,
+	deriveKey,
+	generateSBoxPool,
+	generateSequence,
+} from "#primitives";
 import { buildSetup1Input, buildSetup2Input } from "./encoding.ts";
 import {
 	InvalidBranchDistError,
@@ -9,10 +15,7 @@ import {
 	InvalidValueError,
 	InvalidWordLengthError,
 } from "./errors.ts";
-import { deriveKey } from "./prf.ts";
-import { generateSequence } from "./prng.ts";
-import type { SBoxPool } from "./sbox.ts";
-import { generateSBoxPool, wipeSBoxPool } from "./sbox.ts";
+import { type SBoxPool, wipeSBoxPool } from "./sbox.ts";
 import type { FastParams } from "./types.ts";
 
 const AES_KEY_SIZE = 16;

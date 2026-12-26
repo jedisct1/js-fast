@@ -618,6 +618,16 @@ If the run ends with `}`, the next search starts after that brace.
 Otherwise, it starts at the character that ended the run.
 Any future format that is not compatible with version 1 must use a different opening marker.
 
+## Using Native Code
+
+JavaScript engines without a JIT compiler, such as QuickJS, can be too slow for this cipher.
+
+The slow functions are in their own file, which the rest of the package imports as `#primitives`.
+In your bundler, you can replace that import with your own module.
+It has to export the same functions as [`src/primitives.ts`](src/primitives.ts), and return the same values.
+
+These functions can change in any release, so use an exact version of this package if you do that.
+
 ## References
 
 - [FAST Paper](https://eprint.iacr.org/2021/1171.pdf)
